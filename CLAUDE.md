@@ -7,7 +7,7 @@ LykanOS (named Chymaera OS until 2026-11-07) is an Arch-based security distribut
 turns the profile into a bootable ISO, `lykanos-install-cleanup` is the installer's last step in the new system,
 `lykanos-tool-menu` writes the tools' start-menu entries; `lykanos-art`, built only with the `art` feature, makes its logo
 set and wallpaper). The desktop
-(Yggdrasil on Hyprland, greetd, Yggdrasil's installer), Sarina, Heimdall and `labyrinth-keyring` are packages from Labyrinth
+(Yggdrasil on its own compositor, greetd, Yggdrasil's installer), Sarina, Heimdall and `labyrinth-keyring` are packages from Labyrinth
 OS's signed repository `[labyrinth]`; their code lives in those repositories. Read [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)
 before design decisions; [docs/DESKTOP.md](docs/DESKTOP.md) covers the desktop and what LykanOS adds,
 [docs/INSTALLER.md](docs/INSTALLER.md) the install flow, [docs/TOOLS.md](docs/TOOLS.md) the `[lykanos]` repository.

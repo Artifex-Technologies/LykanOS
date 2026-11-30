@@ -1,7 +1,7 @@
 # Desktop: Yggdrasil
 
 LykanOS's desktop is [Yggdrasil](https://github.com/Artifex-Technologies/Yggdrasil), the desktop environment written in
-Rust that Labyrinth OS uses, running on Hyprland. I decided on 2026-11-07 to use the same desktop as Labyrinth OS rather
+Rust that Labyrinth OS uses, running on its own compositor (on Hyprland until 2026-11-29). I decided on 2026-11-07 to use the same desktop as Labyrinth OS rather
 than keep one of LykanOS's own; the move is recorded in [YGGDRASIL_MOVE.md](YGGDRASIL_MOVE.md). Until 2026-11-07 the
 desktop was KDE Plasma (SDDM, the MacTahoe theme, Kvantum) with an Omarchy-style Hyprland session and two Waybar looks
 beside it. Those files are gone from the profile.
@@ -26,8 +26,9 @@ shortcuts), `docs/INTEGRATIONS.md` and `docs/INSTALLER.md`.
 
 From `profile/packages.x86_64`:
 
-- **The session:** `yggdrasil-session` (Yggdrasil's Hyprland configuration, window rules and keys) on Arch's `hyprland`,
-  with `uwsm`, `xdg-desktop-portal-hyprland`, `xdg-desktop-portal-gtk` and `hyprpolkitagent`.
+- **The session:** `yggdrasil-compositor` (Yggdrasil's own compositor and its session's start), `yggdrasil-session-base`
+  (the session's target and window keys) and `yggdrasil-safe` (Safe Mode: the desktop that last worked, from the login
+  screen), with `xdg-desktop-portal-gtk`.
 - **Yggdrasil's programs:** `yggdrasil-panel` (top bar, dock, start menu, notifications), `yggdrasil-settings`,
   `yggdrasil-minos` (the file manager, and through `yggdrasil-portal` every program's open and save dialog),
   `yggdrasil-agora` (the app store), `yggdrasil-lock` (lock screen and the login screen's greeter), `yggdrasil-idle`,
@@ -73,7 +74,7 @@ the profile; see CLAUDE.md for why they are not in git.
 | Packages | Repository |
 | --- | --- |
 | `yggdrasil-*`, `saga-md`, `liki-icon-theme`, `heimdall-git`, `heimdall-private-mic-git`, `heimdall-multilink-git`, `sarina-git`, `labyrinth-keyring` (and, not on the image, `argus-git` for Agora and `limbo-git`) | `[labyrinth]`: Labyrinth OS's signed package repository |
-| `hyprland`, `greetd`, `cage`, `ghostty`, `gnome-keyring`, `btop`, `ufw`, `clamav` and the rest | Arch (`core`, `extra`, `multilib`) |
+| `greetd`, `cage`, `ghostty`, `gnome-keyring`, `btop`, `ufw`, `clamav` and the rest | Arch (`core`, `extra`, `multilib`) |
 | the security tools | Arch and `[blackarch]` (build only; see [ARCHITECTURE.md](ARCHITECTURE.md)) |
 
 Nothing is built in this repository. Until 2026-11-07 `sarina-git` was built into a local package repository from

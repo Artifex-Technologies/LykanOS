@@ -12,7 +12,7 @@ penetration testing, combining:
   a repo but not bulk-installed: the ISO ships a small offline-usable core and
   Sarina installs the rest on demand
 - **[Yggdrasil](https://github.com/Artifex-Technologies/Yggdrasil)** as the
-  desktop: a desktop environment written in Rust, on Hyprland, with its own top
+  desktop: a desktop environment written in Rust, on its own compositor, with its own top
   bar, dock, Settings, file manager, app store, task manager, Markdown reader,
   lock and login screens and installer. It is the desktop of [Labyrinth OS](https://github.com/Artifex-Technologies/Labyrinth_OS),
   and LykanOS installs the same packages. See [The desktop](#the-desktop)
@@ -72,7 +72,8 @@ booted image). The rest is still being built.
 
 ## The desktop
 
-I decided on 2026-11-07 that LykanOS uses the same desktop as Labyrinth OS: Yggdrasil on Hyprland. Until 2026-11-07 the
+I decided on 2026-11-07 that LykanOS uses the same desktop as Labyrinth OS: Yggdrasil (on Hyprland at first, on its own
+compositor since 2026-11-29). Until 2026-11-07 the
 desktop was KDE Plasma with SDDM, the MacTahoe theme and an Omarchy-style Hyprland session beside it; all of that is gone
 from the profile.
 
@@ -224,7 +225,7 @@ A newer Sarina reaches LykanOS through `pacman -Syu`, like the desktop.
 - [Labyrinth OS](https://github.com/Artifex-Technologies/Labyrinth_OS) — the
   sister system whose signed package repository (`docs/PACKAGE_REPO.md` there)
   supplies the desktop, Heimdall, Sarina and the Labyrinth key.
-- [Hyprland](https://hyprland.org) — the compositor Yggdrasil's session runs on.
+- [Smithay](https://github.com/Smithay/smithay) — the library Yggdrasil's compositor is built on.
 - [greetd](https://sr.ht/~kennylevinsen/greetd/) — the login manager that
   starts Yggdrasil's greeter.
 - [Heimdall](https://github.com/Artifex-Technologies/Heimdall) — the security

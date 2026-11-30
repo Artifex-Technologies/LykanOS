@@ -14,7 +14,7 @@
    installed after the fact, agent-assisted, by Sarina. See "Tool delivery"
    below for why.
 3. **Desktop**: [Yggdrasil](https://github.com/Artifex-Technologies/Yggdrasil)
-   on Hyprland, the same desktop as Labyrinth OS, with greetd and Yggdrasil's
+   on its own compositor, the same desktop as Labyrinth OS, with greetd and Yggdrasil's
    greeter as the login screen. Its packages come from Labyrinth OS's signed
    package repository (`[labyrinth]`, last in both `pacman.conf` files,
    `SigLevel = Required`), not from copies in this repo; LykanOS adds

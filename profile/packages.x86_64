@@ -137,20 +137,19 @@ xfsprogs
 xl2tpd
 zsh
 
-# --- the desktop: Yggdrasil on Hyprland (since 2026-11-07; KDE Plasma, SDDM,
-# Waybar and the Omarchy looks before). The yggdrasil-* packages, heimdall-git and
-# labyrinth-keyring come from Labyrinth OS's signed repository ([labyrinth] in
-# pacman.conf), the same ones Labyrinth installs. docs/DESKTOP.md.
-hyprland
-uwsm
-xdg-desktop-portal-hyprland
+# --- the desktop: Yggdrasil on its own compositor (on Hyprland from 2026-11-07 to
+# 2026-11-29; KDE Plasma, SDDM, Waybar and the Omarchy looks before). The yggdrasil-*
+# packages, heimdall-git and labyrinth-keyring come from Labyrinth OS's signed
+# repository ([labyrinth] in pacman.conf), the same ones Labyrinth installs.
+# docs/DESKTOP.md.
 xdg-desktop-portal-gtk
-hyprpolkitagent
 greetd
 cage
 ghostty
 labyrinth-keyring
-yggdrasil-session
+yggdrasil-compositor
+yggdrasil-session-base
+yggdrasil-safe
 yggdrasil-panel
 yggdrasil-settings
 yggdrasil-minos
@@ -159,7 +158,6 @@ yggdrasil-polkit
 yggdrasil-lock
 yggdrasil-idle
 yggdrasil-keyring-sync
-yggdrasil-xmove
 yggdrasil-clipboard
 yggdrasil-colorpicker
 yggdrasil-calculator
