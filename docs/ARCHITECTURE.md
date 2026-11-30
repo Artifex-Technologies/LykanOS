@@ -43,6 +43,13 @@
    the security tools are in force (`/etc/heimdall/security-tools`, Heimdall's
    `docs/TOOL_RULES.md`); it stays off until they are tested with the tools in a
    LykanOS VM. `ufw` is installed but off. See [DESKTOP.md](DESKTOP.md).
+   **No network before a sign-in** is LykanOS's default (my decision,
+   2026-11-28): `/usr/share/heimdall/net-before-signin` says `no`, so
+   Heimdall's `heimdall-net-gate` holds networking off from power-on until
+   someone signs in and again after the last sign-out (Heimdall's
+   `docs/NET_GATE.md`). The gate does not need the monitor switched on.
+   Settings > Wi-Fi & Network > Connect before sign-in changes it, with the
+   administrator's password.
 6. **AI agent**: [Sarina](https://github.com/Artifex-Technologies/Sarina),
    installed as `sarina-git` from `[labyrinth]`, the same package Labyrinth OS
    installs. Nothing is built in this repo: until 2026-11-07 `sarina-git` was
