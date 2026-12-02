@@ -163,6 +163,8 @@ yggdrasil-clipboard
 yggdrasil-colorpicker
 yggdrasil-calculator
 yggdrasil-taskmanager
+# Event Viewer: the journal, kernel, sign-in and sudo events and the package log (Settings > System > Tools)
+yggdrasil-events
 # Saga MD, the Markdown reader (formatted or source), the default for .md and .txt
 saga-md
 yggdrasil-spell
