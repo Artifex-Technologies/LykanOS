@@ -73,7 +73,8 @@ the profile; see CLAUDE.md for why they are not in git.
 
 | Packages | Repository |
 | --- | --- |
-| `yggdrasil-*`, `saga-md`, `liki-icon-theme`, `heimdall-git`, `heimdall-private-mic-git`, `heimdall-multilink-git`, `sarina-git`, `labyrinth-keyring` (and, not on the image, `argus-git` for Agora and `limbo-git`) | `[labyrinth]`: Labyrinth OS's signed package repository |
+| `yggdrasil-*`, `saga-md`, `liki-icon-theme`, `heimdall-git`, `heimdall-private-mic-git`, `heimdall-multilink-git`, `sarina-git`, `labyrinth-keyring` (and, not on the image, `limbo-git`) | `[labyrinth]`: Labyrinth OS's signed package repository |
+| `argus-git`, `lykan-webaudit` (not on the image yet) | `[lykanos]`: LykanOS's own signed package repository ([TOOLS.md](TOOLS.md)) |
 | `greetd`, `cage`, `ghostty`, `gnome-keyring`, `btop`, `ufw`, `clamav` and the rest | Arch (`core`, `extra`, `multilib`) |
 | the security tools | Arch and `[blackarch]` (build only; see [ARCHITECTURE.md](ARCHITECTURE.md)) |
 
@@ -124,8 +125,8 @@ Labyrinth's catalog lives in Labyrinth's image (`/usr/share/labyrinth`), so on L
 - **Argus** (decided 2026-11-07): the Argus app and the Argus firmware for the Flipper Zero as one entry and one package,
   `argus-git`. The package holds the app (`qFlipper`, also `argus`; shown as Argus) and the firmware built as an update
   bundle, `/usr/share/argus/firmware/argus-firmware.tgz` (in Argus: Install from file), with a `.dfu` for a Flipper in
-  recovery mode. Its recipe is in Labyrinth_OS (`packages/pkgbuilds/argus-git`) and `[labyrinth]` carries it; it is not on
-  Labyrinth's ISO and Labyrinth's Agora does not list it.
+  recovery mode. Since 2026-11-26 it is LykanOS's alone: `[lykanos]` carries it ([TOOLS.md](TOOLS.md)), and Labyrinth's
+  package repository, ISO and Agora no longer have it.
 
 ## The tools in the start menu
 
