@@ -76,7 +76,8 @@ push by its full SHA: `gh run list --commit <sha>`; an empty log zip plus steps 
 All in [docs/CONTRACTS.md](docs/CONTRACTS.md), one section each; a change says `CONTRACT:` in the commit message.
 
 - Provided here: the OS's `ID=lykanos` (Limbo's host policy, the installer's image path, Heimdall's private microphone);
-  the Yggdrasil integration files; Heimdall's `defaults-off` and `security-tools`; the `[lykanos]` repository.
+  the Yggdrasil integration files; Heimdall's `defaults-off`, `security-tools` and `pkgscan-skip.d/lykanos.conf`; the
+  `[lykanos]` repository.
 - Used from others: `[labyrinth]` and its packages; Sarina's package, entry points, account name and `desktop-audit`;
   Heimdall's lock and release command (Heimdall docs/CONTRACTS.md); Yggdrasil's installer and integration format.
 
@@ -88,6 +89,9 @@ docs/plans/BACKLOG.md and docs/plans/LOG.md (private; ask the owner).
 
 - **`profile/packages.x86_64` cannot have trailing comments.** mkarchiso's parser strips the comment but keeps the
   whitespace before it, and pacman cannot resolve the name. Annotations go on their own lines (check above).
+- **A tool added to the core goes into Heimdall's package-scan rule too** (`profile/airootfs/etc/heimdall/pkgscan-skip.d/
+  lykanos.conf`, one name a line), or the scan raises a critical alert for its files; `cargo test` in `tools/` checks the
+  two against each other. A new tool of `[lykanos]` goes there as well.
 - **Pin providers explicitly.** A virtual dependency with several providers (`tessdata`, `ttf-font`, `mysql`,
   `oci-runtime`, `java-runtime`, ...) makes pacstrap print a menu and silently take option 1. New ones need an entry in
   the "explicit provider choices" section.

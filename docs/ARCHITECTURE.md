@@ -42,7 +42,9 @@
    installed but off (`/etc/heimdall/defaults-off`, 2026-11-07). Its rules for
    the security tools are in force (`/etc/heimdall/security-tools`, Heimdall's
    `docs/TOOL_RULES.md`); it stays off until they are tested with the tools in a
-   LykanOS VM. `ufw` is installed but off. See [DESKTOP.md](DESKTOP.md).
+   LykanOS VM. Its scan of each package pacman installs leaves out the tool
+   core and LykanOS's own tools (`/etc/heimdall/pkgscan-skip.d/lykanos.conf`,
+   2026-12-02), whose files ClamAV may know on purpose. `ufw` is installed but off. See [DESKTOP.md](DESKTOP.md).
    **No network before a sign-in** is LykanOS's default (my decision,
    2026-11-28): `/usr/share/heimdall/net-before-signin` says `no`, so
    Heimdall's `heimdall-net-gate` holds networking off from power-on until

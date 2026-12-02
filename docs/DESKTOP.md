@@ -180,6 +180,12 @@ system through them. `ufw` and `clamav` come from Arch.
   a changed tool file is a critical alert; what Sarina starts and an offline tool (hashcat, john) connecting are shown. Not
   covered yet: Wi-Fi monitor mode, payload files, C2 servers. Heimdall stays off until these are tested with the tools in a
   LykanOS VM.
+- **The package scan (2026-12-02, LYK-44):** Heimdall's ClamAV scan of every package pacman installs (Heimdall
+  `docs/IMMUNITY.md`) leaves out the packages `/etc/heimdall/pkgscan-skip.d/lykanos.conf` lists: the tool core above and
+  LykanOS's own tools. Some hold files ClamAV knows on purpose (an exploit framework's payloads, a tool's sample binaries),
+  and each would be a critical alert. Every other package is scanned, a tool installed later that the file does not list
+  too, and each package left out is named in the scan's summary in the journal. Not scanning them means a poisoned copy
+  of one of these packages is not caught. It runs once Heimdall is switched on.
 - **During the install** `lykanos-install-cleanup` enables ClamAV's signature updates (`clamav-freshclam.service`).
 - **Firewall:** `ufw` is installed but off for now: listeners for the security tools need incoming connections.
   `sudo ufw enable` turns it on. The plan: on, with rules for the tools, for places like a hacker convention (DEF CON),

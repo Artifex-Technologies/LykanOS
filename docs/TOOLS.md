@@ -46,3 +46,6 @@ publish carries it (`CLAUDE.md`, "Know-how"). That is a product decision for the
 The source repo builds and signs each tool with Labyrinth's key and uploads it to this repo's `packages` release
 (`lykanos-publish-repo`, modelled on Labyrinth's publisher, documented in that repository). It runs only on
 the PC that holds the signing key. A newer tool reaches LykanOS through `pacman -Syu`, like the desktop.
+
+A new tool's package name also goes into `profile/airootfs/etc/heimdall/pkgscan-skip.d/lykanos.conf` here, so Heimdall's
+package scan does not raise an alert for files ClamAV knows on purpose (the tool core's are there already).

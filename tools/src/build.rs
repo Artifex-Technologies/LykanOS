@@ -276,6 +276,46 @@ pub fn build(p: &Places) -> Result<(), String> {
 mod tests {
     use super::*;
 
+    /// Every security tool of the image's core is in the rule that keeps Heimdall's package scan away from it: a tool added to
+    /// the core without it would raise a critical alert for files ClamAV knows on purpose.
+    #[test]
+    fn the_package_scan_leaves_out_every_tool_of_the_core() {
+        let names = |text: &str| -> Vec<String> {
+            text.lines()
+                .map(|l| l.split('#').next().unwrap_or("").trim().to_string())
+                .filter(|l| !l.is_empty())
+                .collect()
+        };
+        let packages = include_str!("../../profile/packages.x86_64");
+        let start = packages
+            .find("# --- security tooling")
+            .expect("the core's section");
+        let core = &packages[start..];
+        let core = &core[..core[1..].find("\n# ---").map_or(core.len(), |i| i + 1)];
+        let tools: Vec<String> = names(core)
+            .into_iter()
+            .filter(|n| n != "blackarch-keyring")
+            .collect();
+        assert!(tools.len() >= 20, "{tools:?}");
+        let rules = names(include_str!(
+            "../../profile/airootfs/etc/heimdall/pkgscan-skip.d/lykanos.conf"
+        ));
+        for t in &tools {
+            assert!(
+                rules.contains(t),
+                "{t} is in the core but not in lykanos.conf"
+            );
+        }
+        // a rule is a package name (Heimdall ignores, and says, any other line)
+        for r in &rules {
+            assert!(
+                r.bytes()
+                    .all(|c| c.is_ascii_alphanumeric() || b"@._+-".contains(&c)),
+                "{r}"
+            );
+        }
+    }
+
     #[test]
     fn the_newest_package_in_a_listing() {
         let listing = r#"<a href="cachyos-keyring-20240331-1-any.pkg.tar.zst">x</a>

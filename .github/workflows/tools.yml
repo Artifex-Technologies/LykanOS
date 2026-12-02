@@ -5,9 +5,14 @@ on:
     paths:
       - "tools/**"
       - ".github/workflows/tools.yml"
+      # the tool core and Heimdall's package-scan rule, which a test checks against each other
+      - "profile/packages.x86_64"
+      - "profile/airootfs/etc/heimdall/pkgscan-skip.d/**"
   pull_request:
     paths:
       - "tools/**"
+      - "profile/packages.x86_64"
+      - "profile/airootfs/etc/heimdall/pkgscan-skip.d/**"
   workflow_dispatch: {}
 
 permissions:

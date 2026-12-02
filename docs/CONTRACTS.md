@@ -27,8 +27,11 @@ file in the same commit, and is told to the other repository's maintainers.
 ## Heimdall's switches on the image
 
 - **What:** `/etc/heimdall/defaults-off` (Heimdall's install hook leaves it off; `heimdall-enable-defaults --force` switches
-  it on) and `/etc/heimdall/security-tools` (Heimdall's tool rules summarise the security tools' activity instead of
-  alerting on it). Both are Heimdall's contracts (its docs/CONTRACTS.md); LykanOS provides the files.
+  it on), `/etc/heimdall/security-tools` (Heimdall's tool rules summarise the security tools' activity instead of
+  alerting on it) and `/etc/heimdall/pkgscan-skip.d/lykanos.conf` (2026-12-02, LYK-44: the packages Heimdall's package
+  scan leaves out, one name a line: the image's tool core and LykanOS's own tools, whose files ClamAV may know on
+  purpose; root's, 0644, as mkarchiso copies it). All are Heimdall's contracts (its docs/CONTRACTS.md, "What an OS sets
+  for Heimdall"); LykanOS provides the files.
 - **Who:** Heimdall.
 - **Where:** `profile/airootfs/etc/heimdall/`.
 
