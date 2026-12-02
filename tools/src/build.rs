@@ -317,6 +317,25 @@ mod tests {
     }
 
     #[test]
+    fn every_session_may_go_back_to_normal_priority() {
+        let lines: Vec<&str> =
+            include_str!("../../profile/airootfs/etc/security/limits.d/20-lykanos-nice.conf")
+                .lines()
+                .map(str::trim)
+                .filter(|l| !l.is_empty() && !l.starts_with('#'))
+                .collect();
+        let words: Vec<Vec<&str>> = lines
+            .iter()
+            .map(|l| l.split_whitespace().collect())
+            .collect();
+        assert_eq!(
+            words,
+            [vec!["*", "-", "nice", "0"]],
+            "RLIMIT_NICE 20 for every sign-in, nothing else"
+        );
+    }
+
+    #[test]
     fn the_newest_package_in_a_listing() {
         let listing = r#"<a href="cachyos-keyring-20240331-1-any.pkg.tar.zst">x</a>
 <a href="cachyos-keyring-20240331-1-any.pkg.tar.zst.sig">x</a>

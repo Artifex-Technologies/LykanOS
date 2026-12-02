@@ -54,3 +54,5 @@ file in the same commit, and is told to the other repository's maintainers.
 - **Heimdall**: its lock `/etc/heimdall/contained` and `heimdalld contain release`, named in `lykanos-security.conf`.
 - **Yggdrasil**: `yggdrasil-install-system` and its integration format; the start menu's Security folder (freedesktop
   categories).
+  The Task Manager's Efficiency mode relies on RLIMIT_NICE 20 for sessions to switch off completely
+  (`/etc/security/limits.d/20-lykanos-nice.conf`, the same as Labyrinth OS's).

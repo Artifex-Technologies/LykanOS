@@ -34,7 +34,8 @@ From `profile/packages.x86_64`:
   `yggdrasil-agora` (the app store), `yggdrasil-lock` (lock screen and the login screen's greeter), `yggdrasil-idle`,
   `yggdrasil-polkit` (the password box), `yggdrasil-keyring-sync`, `yggdrasil-xmove`, `yggdrasil-clipboard`,
   `yggdrasil-colorpicker`, `yggdrasil-calculator`, `yggdrasil-taskmanager` (the Task Manager, Ctrl + Shift + Esc;
-  2026-11-07), `saga-md` (Saga MD, the Markdown reader: Markdown and text files formatted, or their source to read and
+  2026-11-07; its Efficiency mode switches off completely because every sign-in may raise its own programs back to normal
+  priority, never above: `/etc/security/limits.d/20-lykanos-nice.conf`, RLIMIT_NICE 20, as on Labyrinth OS), `saga-md` (Saga MD, the Markdown reader: Markdown and text files formatted, or their source to read and
   edit; 2026-11-08), `yggdrasil-spell` (with `hunspell-en_us`), `yggdrasil-installer`, `yggdrasil-theme` (GTK and Qt
   look, the pointer) and `liki-icon-theme`.
 - **Terminal:** Ghostty (Super + Return).
