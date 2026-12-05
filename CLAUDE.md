@@ -53,7 +53,7 @@ push by its full SHA: `gh run list --commit <sha>`; an empty log zip plus steps 
 
 - **Privacy.** Never write a host name, network address, SSID, MAC address, serial or the owner's name into a commit or
   file; check the diff before pushing.
-- **Push as you go.** Push every commit as you make it; don't ask first. Stage by explicit path; `git pull --rebase`
+- **Land work through pull requests.** One per finished item, on a branch named after its ID, merged with a merge commit once CI is green (`gh pr merge --merge --delete-branch`); don't ask first. Small doc fixes may go straight to main. Stage by explicit path; `git pull --rebase`
   before pushing.
 - **Packages, not copies.** Do not vendor recipes for the `yggdrasil-*` packages, `sarina-git`, `heimdall-git` or
   `labyrinth-keyring`: they come from `[labyrinth]`, so updates reach LykanOS and Labyrinth OS the same day. Security and
