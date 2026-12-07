@@ -3,6 +3,7 @@
 # LykanOS
 
 [![Build ISO](https://github.com/Artifex-Technologies/LykanOS/actions/workflows/build-iso.yml/badge.svg)](https://github.com/Artifex-Technologies/LykanOS/actions/workflows/build-iso.yml)
+[![License](https://img.shields.io/badge/license-GPL--3.0-blue.svg)](LICENSE)
 
 LykanOS (named Chymaera OS until 2026-11-07; sometimes searched as Lycan OS) is an Arch-based distribution built for security research and
 penetration testing, combining:
@@ -257,8 +258,3 @@ A newer Sarina reaches LykanOS through `pacman -Syu`, like the desktop.
 | [Argus_Firmware](https://github.com/Artifex-Technologies/Argus_Firmware) | Flipper Zero firmware fork |
 | [Daedalus_CAD](https://github.com/Artifex-Technologies/Daedalus_CAD) | 3D modelling and CAD (SketchUp-style) |
 | [Icarus](https://github.com/Artifex-Technologies/Icarus) | vehicle diagnostics and tuning |
-
-## License
-
-[GPL-3.0](LICENSE), matching the convention used by BlackArch and most
-security-tooling distributions.
