@@ -35,8 +35,8 @@ From `profile/packages.x86_64`:
   `yggdrasil-polkit` (the password box), `yggdrasil-keyring-sync`, `yggdrasil-xmove`, `yggdrasil-clipboard`,
   `yggdrasil-colorpicker`, `yggdrasil-calculator`, `yggdrasil-taskmanager` (the Task Manager, Ctrl + Shift + Esc;
   2026-11-07; its Efficiency mode switches off completely because every sign-in may raise its own programs back to normal
-  priority, never above: `/etc/security/limits.d/20-lykanos-nice.conf`, RLIMIT_NICE 20, as on Labyrinth OS), `saga-md` (Saga MD, the Markdown reader: Markdown and text files formatted, or their source to read and
-  edit; 2026-11-08), `yggdrasil-spell` (with `hunspell-en_us`), `yggdrasil-installer`, `yggdrasil-theme` (GTK and Qt
+  priority, never above: `/etc/security/limits.d/20-lykanos-nice.conf`, RLIMIT_NICE 20, as on Labyrinth OS), `saga-git` (Saga, Notes in the menus: plain text and Markdown in tabs, kept on disk as typed; from its own
+  repository since 2026-12-16), `yggdrasil-spell` (with `hunspell-en_us`), `yggdrasil-installer`, `yggdrasil-theme` (GTK and Qt
   look, the pointer) and `liki-icon-theme`.
 - **Terminal:** Ghostty (Super + Return).
 - **Browser:** Firefox.
@@ -50,7 +50,7 @@ From `profile/packages.x86_64`:
   `noto-fonts-emoji`, and `btop` (running programs, in a terminal; Ctrl + Shift + Esc opened it until the Task Manager
   took that key on 2026-11-07).
 
-Saga MD is not made the default program for `.md` and `.txt` files here: Labyrinth's image does that in
+Saga is not made the default program for `.md` and `.txt` files here: Labyrinth's image does that in
 `/etc/xdg/mimeapps.list`, and LykanOS's image has no such file. Which program opens them is not checked yet.
 
 Yggdrasil's other programs (the video player `yggdrasil-player`, the weather `yggdrasil-weather`, the spell-check word
@@ -74,7 +74,7 @@ the profile; see CLAUDE.md for why they are not in git.
 
 | Packages | Repository |
 | --- | --- |
-| `yggdrasil-*`, `saga-md`, `liki-icon-theme`, `heimdall-git`, `heimdall-private-mic-git`, `heimdall-multilink-git`, `sarina-git`, `labyrinth-keyring` (and, not on the image, `limbo-git`) | `[labyrinth]`: Labyrinth OS's signed package repository |
+| `yggdrasil-*`, `saga-git`, `liki-icon-theme`, `heimdall-git`, `heimdall-private-mic-git`, `heimdall-multilink-git`, `sarina-git`, `labyrinth-keyring` (and, not on the image, `limbo-git`) | `[labyrinth]`: Labyrinth OS's signed package repository |
 | `argus-git`, `lykan-webaudit` (not on the image yet) | `[lykanos]`: LykanOS's own signed package repository ([TOOLS.md](TOOLS.md)) |
 | `greetd`, `cage`, `ghostty`, `gnome-keyring`, `btop`, `ufw`, `clamav` and the rest | Arch (`core`, `extra`, `multilib`) |
 | the security tools | Arch and `[blackarch]` (build only; see [ARCHITECTURE.md](ARCHITECTURE.md)) |

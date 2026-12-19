@@ -81,13 +81,13 @@ from the profile.
 - **Login screen:** greetd runs Yggdrasil's greeter (`yggdrasil-greeter`, in `cage`). On the live medium greetd signs the
   live user in by itself.
 - **Programs:** Yggdrasil's top bar and dock, Settings (Wi-Fi, Bluetooth, sound, displays and more), Minos (files),
-  Agora (the app store), the Task Manager (Ctrl + Shift + Esc), Saga MD (the Markdown reader), the lock screen, the
+  Agora (the app store), the Task Manager (Ctrl + Shift + Esc), Saga (Notes: plain text and Markdown in tabs), the lock screen, the
   password box, clipboard history, the colour picker, the calculator, spell checking and the installer. The terminal is
   Ghostty (Super + Return), the browser Firefox, and saved passwords are kept in GNOME Keyring.
 - **Laptops and graphics:** Vulkan for Intel and AMD graphics, Intel video decoding, the sound mixer setups most Intel
   laptops need, and the power modes in Yggdrasil's Settings: the same set as Labyrinth OS's base list (added
   2026-11-07; my first LykanOS laptop is an Intel one).
-- **Where it comes from:** the `yggdrasil-*` packages, `saga-md`, `liki-icon-theme`, `heimdall-git`, `sarina-git` and
+- **Where it comes from:** the `yggdrasil-*` packages, `saga-git`, `liki-icon-theme`, `heimdall-git`, `sarina-git` and
   `labyrinth-keyring` come from Labyrinth OS's signed package repository (`[labyrinth]`, the GitHub release `packages` of
   Labyrinth_OS), built for any 64-bit x86 CPU. It is listed last, with `SigLevel = Required`, both for building the ISO
   and on the installed system, so `pacman -Syu` brings desktop updates the same day Labyrinth gets them.
