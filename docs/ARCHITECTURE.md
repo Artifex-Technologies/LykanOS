@@ -232,8 +232,8 @@ exist at build time.
 
 ```text
 Yggdrasil, Heimdall and Sarina repos
-        │  recipes in Yggdrasil's packages/pkgbuilds (the yggdrasil-* packages, saga-md, liki-icon-theme)
-        │  and Labyrinth_OS's packages/pkgbuilds (sarina-git, heimdall-git, labyrinth-keyring);
+        │  recipes in Yggdrasil's packages/pkgbuilds (the yggdrasil-* packages, liki-icon-theme)
+        │  and Labyrinth_OS's packages/pkgbuilds (sarina-git, heimdall-git, saga-git, labyrinth-keyring);
         │  built and signed by Labyrinth's publish
         ▼
 [labyrinth]   (GitHub release "packages" of Labyrinth_OS; Labyrinth's docs/PACKAGE_REPO.md)
