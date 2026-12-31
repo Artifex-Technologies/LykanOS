@@ -111,7 +111,7 @@ are in `profile/airootfs/usr/share/yggdrasil/integrations/`:
 
 | File | Kind | What it does |
 | --- | --- | --- |
-| `lykanos-branding.conf` | `branding` | The accent colour `#437569`, the wallpaper and the splash logo (see "The look" below). The name and logo come from `/etc/os-release` |
+| `lykanos-branding.conf` | `branding` | The accent colour `#437569`, the wallpaper, the splash logo and the start button's logo (see "The look" below). The name and logo come from `/etc/os-release` |
 | `lykanos-installer.conf` | `installer` | Points the installer window at `yggdrasil-install-system` and names LykanOS's clean-up. Live medium only. See [INSTALLER.md](INSTALLER.md) |
 | `lykanos-security.conf` | `security` | Heimdall in the panel and Settings: its alerts, the "contained" state of Sarina and its release, the files Heimdall holds, and Settings > Wi-Fi & Network > Devices and Wi-Fi checks |
 | `lykanos-packages.conf` | `packages` | Agora's own catalog for LykanOS (`/usr/share/lykanos/agora/catalog.json`, edition `lykanos`): what only LykanOS offers, from `[labyrinth]`. See "Agora on LykanOS" below |
